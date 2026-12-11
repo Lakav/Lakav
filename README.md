@@ -15,6 +15,5 @@ Développeur freelance à Issy-les-Moulineaux. Je conçois des applications web,
 
 - **[RoundLab](https://lakav.github.io/RoundLab/)** : analyse de données de match entièrement dans le navigateur. Décodeur en Rust compilé en WebAssembly, moteur d'analyse en TypeScript.
 - **Koeff** : outil de calcul de rentabilité avec reconnaissance de caractères exécutée en local.
-- **[PizzaReda](https://github.com/Lakav/PizzaReda)** : API de prise de commandes en FastAPI, avec interfaces client et vendeur.
 
 La plupart de mes réalisations professionnelles (trois ans chez OCCION, bureau d'études) sont dans des dépôts privés : elles sont présentées sur [mon site](https://lakav.github.io).
